@@ -1,0 +1,13 @@
+{
+  "name": "twitch-field",
+  "version": "1.0.0",
+  "description": "Twitch chat for OBS with best customizations.",
+  "main": "raid.js",
+  "scripts": {
+    "start": "node raid.js",
+    "stop": "kill $(cat twitch-field.pid)"
+  },
+  "dependencies": {
+    "tmi.js": "^1.8.5"
+  }
+}
